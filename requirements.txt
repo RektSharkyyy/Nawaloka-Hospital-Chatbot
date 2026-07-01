@@ -105,3 +105,11 @@ mypy>=1.8.0                       # Static type checking
 pytest>=8.0.0                     # Testing framework
 pytest-asyncio>=0.23.0            # Async test support
 
+# ========================================
+# Voice Agent (LiveKit)
+# ========================================
+livekit-agents>=0.11.0
+livekit-plugins-silero>=0.4.0
+livekit-plugins-deepgram>=0.5.0
+livekit-plugins-openai>=0.8.0
+
