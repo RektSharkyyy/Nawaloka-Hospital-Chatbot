@@ -14,7 +14,7 @@ def get_stt():
     # Create the STT instance
     # Note: Deepgram supports Sinhala ('si'). If you are testing with English first, change it to 'en-US'
     stt = deepgram.STT(
-        language="si",           # 'si' for Sinhala, 'en-US' for English
+        language="en-US",           # 'si' for Sinhala, 'en-US' for English
         model="nova-2"           # Deepgram's latest and fastest model
     )
     
